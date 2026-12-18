@@ -118,7 +118,7 @@ window.researchFieldsData = {
       venue: "ACM AutomotiveUI",
       year: 2026,
       status: "Published",
-      href: "#publication-c3"
+      href: "publications.html#publication-c3"
     },
     {
       code: "C2",
