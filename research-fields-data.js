@@ -75,20 +75,20 @@ window.researchFieldsData = {
   publications: [
     {
       code: "U4",
-      title: "Gaze-Gesture Multimodal Interaction",
+      title: "EmbleMR: Gaze-Gesture Multimodal Interaction with Real-World Objects in Mixed Reality",
       authors: "Gangtae Park, Juyoung Lee, Hyunyoung Han, Jieun Han, Ian Oakley",
-      venue: "",
-      year: null,
-      status: "Under review",
+      venue: "ACM CHI 2027",
+      year: 2027,
+      status: "Accepted",
       href: "publications.html#publication-u4"
     },
     {
       code: "U3",
-      title: "Externalization of Tacit Knowledge",
+      title: "PolicyProbe: Using Robot Policies to Prioritize and Evaluate Explanations of Embodied Skill",
       authors: "Hyunyoung Han, Jieyeon Woo, Mingyu Han, Ammar Al-Taie, John H Williamson, Roderick Murray-Smith, Ian Oakley",
-      venue: "",
-      year: null,
-      status: "Under review",
+      venue: "ACM CHI 2027",
+      year: 2027,
+      status: "Accepted",
       href: "publications.html#publication-u3"
     },
     {
