@@ -285,7 +285,7 @@ h2.section-heading { color: var(--green); }
   gap: 1.5rem clamp(1.5rem, 3vw, 3rem);
   align-items: start;
 }
-.home-updates { margin-top: 1.625rem; font-size: 0.875rem; line-height: 1.55; }
+.home-updates { margin-top: 1.125rem; font-size: 0.875rem; line-height: 1.55; }
 .home-updates[aria-busy] { min-height: 16rem; }
 .updates-heading {
   display: flex;
@@ -335,7 +335,7 @@ h2.section-heading { color: var(--green); }
   .updates-archive #travel { position: static; }
   .updates-archive #travel:target { min-height: calc(100svh - var(--site-header-height) - var(--site-footer-height) - 2rem); }
 }
-@media screen and (max-width: 53em) {
+@media screen {
   .updates-switch [role="tablist"] { display: flex; gap: clamp(1rem, 5vw, 1.75rem); }
   .updates-switch button {
     min-height: 44px;

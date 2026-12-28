@@ -56,8 +56,8 @@
     }
   }
 
-  function setupMobileTabs(home) {
-    const mobile = matchMedia("screen and (max-width: 53em)");
+  function setupHomeTabs(home) {
+    const screenMode = matchMedia("screen");
     const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
     const header = home.querySelector(".updates-switch");
     const track = home.querySelector(".updates-grid");
@@ -89,14 +89,14 @@
 
     function configure() {
       clearTimeout(settle);
-      header.hidden = !mobile.matches;
+      header.hidden = !screenMode.matches;
       panels.forEach((panel, i) => {
         panel.inert = false;
-        panel.setAttribute("aria-labelledby", mobile.matches ? tabs[i].id : panel.querySelector("h2").id);
-        if (mobile.matches) panel.setAttribute("role", "tabpanel");
+        panel.setAttribute("aria-labelledby", screenMode.matches ? tabs[i].id : panel.querySelector("h2").id);
+        if (screenMode.matches) panel.setAttribute("role", "tabpanel");
         else panel.removeAttribute("role");
       });
-      if (mobile.matches) show(active, false);
+      if (screenMode.matches) show(active, false);
     }
 
     tabs.forEach((tab, index) => {
@@ -111,15 +111,15 @@
     });
     // Wait for native touch scrolling and snapping to finish before resizing the slot.
     track.addEventListener("scroll", () => {
-      if (!mobile.matches) return;
+      if (!screenMode.matches) return;
       clearTimeout(settle);
       settle = setTimeout(() => select(track.scrollLeft > track.clientWidth / 2 ? 1 : 0), 90);
     }, { passive: true });
     function followHash() {
       const index = panels.findIndex(panel => location.hash === "#" + panel.id);
-      if (index !== -1 && mobile.matches) show(index, false);
+      if (index !== -1 && screenMode.matches) show(index, false);
     }
-    mobile.addEventListener("change", configure);
+    screenMode.addEventListener("change", configure);
     window.addEventListener("hashchange", followHash);
     configure();
     followHash();
@@ -127,7 +127,7 @@
 
   const home = document.querySelector(".home-updates");
   if (home) {
-    setupMobileTabs(home);
+    setupHomeTabs(home);
     // Links to both archives are always available, including when a fetch fails.
     home.setAttribute("aria-busy", "true");
     loadHome(home)
