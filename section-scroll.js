@@ -25,7 +25,8 @@
 
   function anchorPosition() {
     if (!anchor?.isConnected) return null;
-    const top = anchor.getBoundingClientRect().top + window.scrollY - headerHeight;
+    const margin = parseFloat(getComputedStyle(anchor).scrollMarginTop) || 0;
+    const top = anchor.getBoundingClientRect().top + window.scrollY - headerHeight - margin;
     const limit = Math.max(0, root.scrollHeight - root.clientHeight);
     return Math.max(0, Math.min(top, limit));
   }

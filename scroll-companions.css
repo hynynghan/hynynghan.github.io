@@ -1,3 +1,7 @@
+/* Reserve room from the start so the text never reflows as panels fade in. */
+@media screen and (min-width: 72em) and (min-height: 24em) {
+  .site-frame:has(#about) { max-width: calc(100% - 24rem); }
+}
 .scroll-companions[hidden], .scroll-companions [hidden] { display: none; }
 .companion-profile, .companion-navigation { --companion-duration: 420ms; position: fixed; z-index: 8; top: 50%; width: var(--companion-width); max-height: max(0px, calc(100dvh - 2 * var(--companion-top))); overflow-y: auto; background: var(--white); opacity: 0; transform: translate(var(--companion-enter-x), calc(-50% + 0.5rem)) scale(.96); clip-path: inset(12% 0 12% 0); transition: opacity var(--companion-duration) cubic-bezier(.2, .75, .25, 1), transform var(--companion-duration) cubic-bezier(.2, .75, .25, 1), clip-path var(--companion-duration) cubic-bezier(.2, .75, .25, 1); }
 .scroll-companions[data-visible="true"][data-layout="wide"] > aside,

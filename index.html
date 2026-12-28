@@ -7,13 +7,14 @@
   <meta name="theme-color" content="#f8f8f6">
   <title>Hyunyoung Han</title>
   <link rel="icon" href="assets/avatar.png" type="image/png">
-  <link rel="stylesheet" href="styles.css?v=compact-research-labels">
-  <link rel="stylesheet" href="scroll-companions.css?v=companion-fade">
+  <link rel="stylesheet" href="styles.css?v=swipe-updates">
+  <link rel="stylesheet" href="scroll-companions.css?v=laptop-panels">
   <link rel="stylesheet" href="name-pronunciation.css?v=icon-alignment">
   <link rel="stylesheet" href="research-fields.css?v=compact-research-labels">
+  <script src="updates.js?v=swipe-updates" defer></script>
   <script src="venue-logos.js" defer></script>
-  <script src="section-scroll.js" defer></script>
-  <script src="scroll-companions.js?v=companion-fade" defer></script>
+  <script src="section-scroll.js?v=scroll-margin" defer></script>
+  <script src="scroll-companions.js?v=laptop-panels" defer></script>
   <script src="name-pronunciation.js?v=profile-pronunciation" defer></script>
   <script src="research-fields-data.js?v=selected-publication-links" defer></script>
   <script src="research-fields.js?v=parenthesized-citations" defer></script>
@@ -54,19 +55,29 @@
 <p id="name-pronunciation-status" class="name-pronunciation-status" role="status" aria-live="polite"></p>
 <p>His research and academic pursuits have been supported by the NRF Master&#x27;s Research Grant (2024–2025), the Outstanding Doctoral Scholarship (2026–2030), and the Kim Young-Han Scholarship (2026–2027), along with various other fellowships from KAIST, IITP, KOSAF, and NRF.</p>
 </div>
-        <section id="recent-news" class="recent-news" aria-labelledby="recent-news-title">
-          <div class="recent-news-heading">
+      </div>
+    </div>
+    <div class="home-updates">
+      <div class="updates-heading updates-switch" hidden>
+        <div role="tablist" aria-label="Updates">
+          <button type="button" role="tab" id="news-tab" aria-controls="recent-news">Recent News</button>
+          <button type="button" role="tab" id="travel-tab" aria-controls="travel">Travel</button>
+        </div>
+      </div>
+      <div class="updates-grid">
+        <section id="recent-news" aria-labelledby="recent-news-title">
+          <header class="updates-heading">
             <h2 id="recent-news-title">Recent News</h2>
-            <a class="news-more" href="news.html">Load more</a>
-          </div>
-          <ul class="news-list">
-            <li><time datetime="2026-12">Dec 2026</time> <span>A paper has been accepted to <a href="https://conference.hcikorea.org/hcik2027/main/main.asp">HCI Korea 2027</a>.</span></li>
-            <li><time datetime="2026-12">Dec 2026</time> <span>Two papers have been accepted to <a href="https://chi2027.acm.org/">CHI 2027</a>.</span></li>
-            <li><time datetime="2026-11">Nov 2026</time> <span>Our lab is looking for winter interns. Take a look at the projects <a href="https://docs.google.com/presentation/d/1aNriNH0fanv6N2sJel0CICK9tgWz3bsf/edit?slide=id.p1#slide=id.p1">here</a>. Feel free to email me about my projects.</span></li>
-            <li><time datetime="2026-11">Nov 2026</time> <span>Participated in NVIDIA Robotics day at KAIST.</span></li>
-            <li><time datetime="2026-11">Nov 2026</time> <span>KR-CA joint research proposal (with Prof. <a href='https://www.lhkim.com/'>Lawrence Kim</a>) has been selected.</span></li>
-            <li><time datetime="2026-11">Nov 2026</time> <span>Recognized twice as an outstanding reviewer for <a href="https://chi2027.acm.org/">CHI 2027</a>.</span></li>
-          </ul>
+            <a href="news.html#recent-news" aria-label="View all news">View all <span aria-hidden="true">→</span></a>
+          </header>
+          <ul class="updates-list"></ul>
+        </section>
+        <section id="travel" aria-labelledby="travel-title">
+          <header class="updates-heading">
+            <h2 id="travel-title">Travel</h2>
+            <a href="news.html#travel" aria-label="View all travel">View all <span aria-hidden="true">→</span></a>
+          </header>
+          <ul class="updates-list"></ul>
         </section>
       </div>
     </div>

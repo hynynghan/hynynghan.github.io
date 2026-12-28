@@ -125,7 +125,7 @@
     const bounds = frame.getBoundingClientRect();
     const viewportWidth = document.documentElement.clientWidth;
     const sideSpace = Math.min(bounds.left, viewportWidth - bounds.right);
-    const edgeGap = rem;
+    const edgeGap = 0.5 * rem;
     wide = sideSpace >= 10 * rem + 2 * edgeGap && window.innerHeight >= 2 * headerBottom + 8 * rem;
     root.dataset.layout = wide ? "wide" : "compact";
     if (wide) {
