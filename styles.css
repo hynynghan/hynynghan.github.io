@@ -364,9 +364,16 @@ h2.section-heading { color: var(--green); }
   /* Keep the next slide visible during a swipe without reserving its height. */
   .home-updates [role="tabpanel"][inert] { height: 1px; }
 }
+@media screen and (max-width: 42.5em) {
+  .home-updates { font-size: calc(0.875rem - 1px); }
+  .updates-switch button { font-size: calc(1.125rem - 1px); }
+  .home-updates .updates-heading a,
+  .home-updates .updates-list > li > time,
+  .home-updates .travel-date { font-size: calc(0.8125rem - 1px); }
+}
 @media (max-width: 30em) {
   .news-month { grid-template-columns: minmax(0, 1fr); gap: 0.5rem; }
-  .home-updates { font-size: 0.9375rem; }
+  .home-updates { font-size: calc(0.9375rem - 1px); }
   .updates-list > li { column-gap: 0.5rem; }
 }
 @media print {
